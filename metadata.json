@@ -1,0 +1,6 @@
+{
+  "name": "Alfan Fazan Jr.",
+  "description": "Native blog reader for fasen.my.id with offline support, bookmarks, and notifications.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
